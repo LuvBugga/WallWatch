@@ -1,0 +1,23 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+secrets/
+.pio/
+*.elf
+*.bin
+*.map
+*.pt
+*.onnx
+*.log
+supabase/.temp/
+
+# Node tooling
+node_modules/
+
+firmware/esp32cam/secrets.h
+firmware/tls-diagnostic/secrets.h
